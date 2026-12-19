@@ -1,5 +1,9 @@
 # Boost make.fun's newest posts on X
 
+![Made for make.fun](https://img.shields.io/badge/Made_for-make.fun-blue)
+![Bounty](https://img.shields.io/badge/Bounty-boost--x--daily--20261218--2000-green)
+![Play code](https://img.shields.io/badge/Play_code-makefun--whistle--mandolin--waffle-orange)
+
 Entry for the make.fun bounty: https://make.fun/bounty/boost-x-daily-20261218-2000
 
 Play code: `makefun-whistle-mandolin-waffle`
